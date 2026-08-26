@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BELLA STUDIO | Salão de Beleza & Estética</title>
+  <meta name="description" content="Bella Studio - Salão de beleza e estética com alma. Transformamos sua beleza com carinho, profissionalismo e atendimento personalizado.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra Superior de Acessibilidade -->
+  <div class="top-bar">
+    <div class="accessibility-controls">
+      <span class="studio-tag">✦ BELLA STUDIO</span>
+      <div class="controls-group">
+        <button id="btnAumentarFonte" title="Aumentar Fonte" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button id="btnDiminuirFonte" title="Diminuir Fonte" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button id="btnTema" title="Alternar Tema" aria-label="Alternar entre modo claro e escuro">🌙 Modo Escuro</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    
+    <!-- CABEÇALHO - APRESENTAÇÃO DO SALÃO -->
+    <header class="hero">
+      <div class="hero-badge">
+        <span class="tag">✦ BELEZA & ESTÉTICA</span>
+      </div>
+      
+      <div class="hero-content">
+        <div class="hero-icon">✦</div>
+        <h1>BELLA STUDIO</h1>
+        <div class="hero-line"></div>
+        <p class="hero-subtitle">Transformando beleza, elevando autoestima</p>
+        <p class="hero-description">
+          Onde a arte da beleza encontra o cuidado com você. 
+          Tratamentos personalizados que realçam sua essência e renovam sua confiança.
+        </p>
+      </div>
+      
+      <!-- ==================================================== -->
+      <!-- NOVA PRIMEIRA IMAGEM (A QUE VOCÊ PEDIU)             -->
+      <!-- ==================================================== -->
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?q=80&w=2070&auto=format&fit=crop" alt="Interior do salão com cadeiras pretas, espelho oval e parede de madeira branca">
+      </div>
+      <span class="image-credits">Foto por Unsplash / Salão de Beleza</span>
+    </header>
+
+    <!-- CARDS - NOSSOS SERVIÇOS E DIFERENCIAIS -->
+    <section class="card-grid">
+      <div class="card card-primary">
+        <div class="card-icon">✦</div>
+        <h3>Nossos Serviços</h3>
+        <ul>
+          <li>
+            <span class="li-icon">💇‍♀️</span>
+            <div>
+              <strong>Cabelos</strong>
+              <span>Cortes, coloração, mechas, hidratação e tratamentos capilares</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">💅</span>
+            <div>
+              <strong>Manicure & Pedicure</strong>
+              <span>Esmaltação, alongamento, nail art e cuidados com as mãos</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">💄</span>
+            <div>
+              <strong>Maquiagem</strong>
+              <span>Maquiagem social, noiva, festa e visagismo personalizado</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">✨</span>
+            <div>
+              <strong>Estética Facial & Corporal</strong>
+              <span>Limpeza de pele, massagens, drenagem e tratamentos relaxantes</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card card-secondary">
+        <div class="card-icon">✦</div>
+        <h3>Nossa Essência</h3>
+        <ul>
+          <li>
+            <span class="li-icon">💜</span>
+            <div>
+              <strong>Atendimento Personalizado</strong>
+              <span>Cada cliente é único, com necessidades e desejos especiais</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">🌿</span>
+            <div>
+              <strong>Produtos Naturais</strong>
+              <span>Utilizamos produtos veganos, livres de crueldade e sustentáveis</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">🏠</span>
+            <div>
+              <strong>Ambiente Aconchegante</strong>
+              <span>Um espaço acolhedor onde você se sente em casa</span>
+            </div>
+          </li>
+          <li>
+            <span class="li-icon">🌟</span>
+            <div>
+              <strong>Profissionais Qualificados</strong>
+              <span>Equipe especializada e em constante atualização</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SIMULADOR DE ORÇAMENTO -->
+    <section class="game-card">
+      <h2>💄 Simulador de Orçamento</h2>
+      <p>Descubra uma estimativa personalizada para o seu serviço:</p>
+      
+      <div class="input-group">
+        <label for="servico">Qual serviço você deseja?</label>
+        <div class="input-wrapper">
+          <select id="servico" class="select-style">
+            <option value="cabelo">💇‍♀️ Cabelos (Corte + Tratamento)</option>
+            <option value="unhas">💅 Manicure & Pedicure</option>
+            <option value="maquiagem">💄 Maquiagem Social</option>
+            <option value="noiva">💍 Maquiagem para Noiva</option>
+            <option value="estetica">✨ Estética Facial</option>
+            <option value="completo">🌟 Pacote Completo</option>
+          </select>
+          <button id="btnCalcular" class="btn-beauty">CALCULAR ESTIMATIVA</button>
+        </div>
+      </div>
+
+      <div id="resultado" class="result-box hidden">
+        <h3>💎 Estimativa de Investimento</h3>
+        <p id="textoResultado"></p>
+        <small class="result-note">* Valores baseados em médias de mercado. Consulte-nos para um orçamento detalhado e personalizado.</small>
+      </div>
+    </section>
+
+    <!-- TABELA - TIPOS DE SERVIÇOS -->
+    <section class="game-card">
+      <h2>💅 Nossos Serviços</h2>
+      <p>Conheça os serviços oferecidos pelo Bella Studio:</p>
+      
+      <div class="table-responsive">
+        <table class="beauty-table">
+          <thead>
+            <tr>
+              <th>Serviço</th>
+              <th>Descrição</th>
+              <th>Valor Médio (R$)</th>
+              <th>Duração</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Corte + Tratamento</strong></td>
+              <td>Corte moderno com hidratação intensa</td>
+              <td>R$ 80 - R$ 150</td>
+              <td>1h - 1h30</td>
+            </tr>
+            <tr>
+              <td><strong>Manicure & Pedicure</strong></td>
+              <td>Esmaltação, cutilagem e cuidado completo</td>
+              <td>R$ 50 - R$ 100</td>
+              <td>1h - 1h30</td>
+            </tr>
+            <tr>
+              <td><strong>Maquiagem Social</strong></td>
+              <td>Maquiagem personalizada para eventos</td>
+              <td>R$ 120 - R$ 250</td>
+              <td>1h - 1h30</td>
+            </tr>
+            <tr>
+              <td><strong>Limpeza de Pele</strong></td>
+              <td>Limpeza profunda com produtos naturais</td>
+              <td>R$ 100 - R$ 200</td>
+              <td>1h - 1h30</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE NÓS -->
+    <section class="game-card about-section">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>✦ Sobre o Bella Studio</h2>
+          <div class="hero-line" style="margin: 15px 0;"></div>
+          <p>
+            Fundado com muito <strong>amor e dedicação</strong>, o <strong>Bella Studio</strong> 
+            nasceu da paixão por realçar a beleza única de cada pessoa.
+          </p>
+          <p>
+            Acreditamos que a <strong>verdadeira beleza</strong> vem de dentro, e nosso 
+            papel é ajudar você a se sentir confiante, radiante e renovada.
+          </p>
+          <p>
+            <strong>Bella</strong> significa "bonita" em italiano. Assim como nosso nome, 
+            nossa missão é fazer você se sentir a sua versão mais bela.
+          </p>
+          <div class="about-tags">
+            <span>#SalãoDeBeleza</span>
+            <span>#Estética</span>
+            <span>#Autoestima</span>
+            <span>#BelezaComAlma</span>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Salão de beleza colorido e acolhedor com atendimento personalizado">
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE CONTATO -->
+    <section class="game-card conclusion-card">
+      <h2>💜 Vamos Realçar Sua Beleza?</h2>
+      <p>
+        Agende uma consulta e descubra como podemos transformar sua autoestima 
+        com carinho, profissionalismo e atenção aos detalhes.
+      </p>
+      
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📧</span>
+          <span>contato@bellastudio.com</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📱</span>
+          <span>(54) 99999-9999</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>Rua das Flores, 123 - Centro</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📸</span>
+          <span>@bellastudio</span>
+        </div>
+      </div>
+      
+      <div class="cta-box">
+        <a href="#" class="btn-whatsapp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          AGENDAR PELO WHATSAPP
+        </a>
+        <a href="#" class="btn-instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="white">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+          @bellastudio
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-icon">✦</span>
+        <span class="footer-name">BELLA STUDIO</span>
+      </div>
+      <p class="footer-tagline">Transformando beleza, elevando autoestima</p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2026 Bella Studio - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
